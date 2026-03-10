@@ -1,0 +1,126 @@
+/* tasks.css */
+*{
+    margin: 0;
+    padding: 0;
+}
+.tasks-container {
+    color: #ececec;
+    padding: 35px;
+    background-color: #212121;
+    min-height: 100vh;
+}
+.tasks-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+}
+
+.back-btn {
+    color: #10a37f;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.add-task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.add-task-form input {
+    flex: 1;
+    background-color: #2f2f2f;
+    border: 1px solid #444;
+    color: #ececec;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.add-task-form button {
+    background-color: #10a37f;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.add-task-form button:hover {
+    opacity: 0.9;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-card {
+    background-color: #2f2f2f;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.1s;
+}
+
+
+.task-card.completed {
+    opacity: 0.5;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.task-title {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.task-card.completed .task-title {
+    text-decoration: line-through;
+}
+
+.task-meta {
+    font-size: 12px;
+    color: #8e8ea0;
+}
+
+.task-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #3f3f3f;
+}
+
+.action-btn.delete:hover {
+    background-color: #442727;
+}
